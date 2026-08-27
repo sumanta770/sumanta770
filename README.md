@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Sumanta 👋
 
-<!--
-**sumanta770/sumanta770** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Networking & IT
 
-Here are some ideas to get you started:
+I'm building hands-on networking projects while studying for the
+Cisco CCNA, with a focus on routing, switching, network security,
+and troubleshooting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+- Cisco CCNA 200-301
+- Enterprise networking
+- Routing & switching
+- Network security
+- Network troubleshooting
+
+## Featured Project
+
+### NetworkChuck Coffee — CCNA Enterprise Network Lab
+
+A multi-site Cisco Packet Tracer enterprise network featuring:
+
+- VLANs and 802.1Q trunking
+- EtherChannel / LACP
+- Spanning Tree Protocol
+- HSRP
+- OSPFv2
+- DHCP
+- ACLs
+- SSH
+- NAT/PAT
+- NTP / Syslog
+- WAN redundancy
+
+[View the project →](https://github.com/sumanta770/networkchuck-coffee-ccna-lab)
+
+## Skills I'm Practicing
+
+`Cisco IOS` `IPv4` `VLANs` `OSPF` `HSRP` `ACLs` `NAT/PAT`
+`EtherChannel` `STP` `DHCP` `SSH` `Network Troubleshooting`
